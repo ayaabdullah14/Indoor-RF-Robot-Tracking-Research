@@ -4,6 +4,14 @@
 
 **Status — Pending team entries.** Add findings after individual reading and bring unresolved claims to the next meeting. Link exact evidence and distinguish a reported result from your interpretation or proposal.
 
+## Foundations into experiments
+
+Bring one idea from your foundational notes and show how a core experiment tests it or how the team could test it. Record review guidance and physical results with separate sources.
+
+| Foundational idea and location | Linked experiment or proposed test | What we would check |
+|---|---|---|
+| _Pending_ | | |
+
 ## Comparisons
 
 | Question | Papers and exact locations | What the evidence supports | Limitation or next test |

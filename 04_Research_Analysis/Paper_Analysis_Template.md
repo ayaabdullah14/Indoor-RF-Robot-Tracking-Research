@@ -1,5 +1,7 @@
 # Paper analysis template
 
+Use this for the seven Level 2 experiments. For Level 1, use the [short foundational prompts](../01_Learning_and_Fundamentals/Foundational_Reading.md#how-to-write-the-notes) and the notes file in your member workspace.
+
 - **Paper ID and citation** —
 - **Official link, DOI and version read** —
 - **Analyst, date and review status** —

@@ -4,7 +4,17 @@
 
 Design repeatable static and moving trials. Choose independent ground truth and measure error, availability, delay, and recovery.
 
-## Your seven required papers
+## Level 1 — Three shared foundations
+
+Use P09 to define a metric, a ground-truth source, and a test condition that changes during a run.
+
+- [P01 — Robot geometry and fusion](../../01_Learning_and_Fundamentals/Foundational_Reading.md#p01)
+- [P02 — Architecture and RF measurement trade-offs](../../01_Learning_and_Fundamentals/Foundational_Reading.md#p02)
+- [P09 — Metrics and changing conditions](../../01_Learning_and_Fundamentals/Foundational_Reading.md#p09)
+
+Read the assigned excerpts and save three short answers in [your foundational notes](Foundational_Notes.md).
+
+## Level 2 — Seven experimental papers
 
 Open each paper guide for its PDF, assigned sections, and reading question. Save your work in the matching analysis file.
 
@@ -20,22 +30,27 @@ Open each paper guide for its PDF, assigned sections, and reading question. Save
 
 ## Weekly schedule
 
-| Day | Reading | Checkpoint |
+| Day | Reading and work | Checkpoint |
 |---|---|---|
-| 1 | C1 and C3 | Draw a signal-to-map pipeline and note one variable that changes between experiments. |
-| 2 | C2 and E1 | Check how receiver count affects evaluation. |
-| 3 | E2 | Sketch a route with stops and speed changes. |
-| 4 | E3 | Define the test manifest and pipeline timestamps. |
-| 5 | E4 | Choose unobstructed and obstructed dataset traces. |
-| 6 | Same-trace exercise and peer review | Compare a baseline and one change using a shared recording if available. Log any missing evidence. |
-| 7 | Team design meeting | Share one result, one limitation, and one proposed test. |
+| 1 | P01, P02, then C1 | Sketch the measurement geometry and receiver chain. Note how C1 builds the radio map. |
+| 2 | P09 and C3 | Explain what changes between fixed-point and moving trials and define one metric. |
+| 3 | C2 and E1 | Check C2’s calibration assumptions. Check how receiver count affects evaluation. |
+| 4 | E2 | Sketch a route with stops and speed changes. |
+| 5 | E3 | Define the test manifest and pipeline timestamps. |
+| 6 | E4, worked example, and peer review | Choose unobstructed and obstructed dataset traces. Use a common trace if one is ready. |
+| 7 | Team design discussion | Share one result, one limitation, and one proposed test. |
+
+See the [shared weekly plan](../Reading_Plan.md#time-budget) for reading times and when to extend the schedule.
 
 ## What to analyze
+
+Use the detailed template for the seven Level 2 papers. The Level 1 notes are brief responses to the stated prompts.
 
 Sketch routes with changes in speed, turns, and stops. Specify clear and obstructed signal paths, a held-out session, clock alignment, and what to log when the signal drops. Include exact evidence locations and test conditions. Use the [full analysis template](../../04_Research_Analysis/Paper_Analysis_Template.md) for more detail.
 
 ## Progress checklist
 
+- [ ] Complete the three brief foundational notes.
 - [ ] Finish the three shared analyses and compare the experiments.
 - [ ] Finish the four specialist analyses and work one equation or algorithm example.
 - [ ] Review evidence with a teammate and save your contribution in [Shared Findings](../Shared_Findings.md).

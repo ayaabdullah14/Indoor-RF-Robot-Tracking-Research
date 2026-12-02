@@ -4,7 +4,17 @@
 
 Turn RF readings into measurement equations. Explain position ambiguity, prediction and correction, the role of odometry, and the difference between direction of travel and body heading.
 
-## Your seven required papers
+## Level 1 — Three shared foundations
+
+Use P01 to explain what one RF reading constrains and how a motion sensor changes the estimate.
+
+- [P01 — Robot geometry and fusion](../../01_Learning_and_Fundamentals/Foundational_Reading.md#p01)
+- [P02 — Architecture and RF measurement trade-offs](../../01_Learning_and_Fundamentals/Foundational_Reading.md#p02)
+- [P09 — Metrics and changing conditions](../../01_Learning_and_Fundamentals/Foundational_Reading.md#p09)
+
+Read the assigned excerpts and save three short answers in [your foundational notes](Foundational_Notes.md).
+
+## Level 2 — Seven experimental papers
 
 Open each paper guide for its PDF, assigned sections, and reading question. Save your work in the matching analysis file.
 
@@ -20,22 +30,27 @@ Open each paper guide for its PDF, assigned sections, and reading question. Save
 
 ## Weekly schedule
 
-| Day | Reading | Checkpoint |
+| Day | Reading and work | Checkpoint |
 |---|---|---|
-| 1 | C1 and C3 | Draw a signal-to-map pipeline and note one variable that changes between experiments. |
-| 2 | C2 and T1 | Compare raw and filtered measurements. |
-| 3 | T2 | Work an irregular-time filter update. |
-| 4 | T3 | Sketch single-anchor motion constraints. |
-| 5 | T4 | Compare online estimates with smoothing. |
-| 6 | Same-trace exercise and peer review | Compare a baseline and one change using a shared recording if available. Log any missing evidence. |
-| 7 | Team design meeting | Share one result, one limitation, and one proposed test. |
+| 1 | P01, P02, then C1 | Sketch the measurement geometry and receiver chain. Note how C1 builds the radio map. |
+| 2 | P09 and C3 | Explain what changes between fixed-point and moving trials and define one metric. |
+| 3 | C2 and T1 | Check C2’s calibration assumptions. Compare raw and filtered measurements. |
+| 4 | T2 | Work an irregular-time filter update. |
+| 5 | T3 | Sketch single-anchor constraints and ambiguity. |
+| 6 | T4, worked example, and peer review | Compare causal estimates with smoothing. Use a common trace if one is ready. |
+| 7 | Team design discussion | Share one result, one limitation, and one proposed test. |
+
+See the [shared weekly plan](../Reading_Plan.md#time-budget) for reading times and when to extend the schedule.
 
 ## What to analyze
+
+Use the detailed template for the seven Level 2 papers. The Level 1 notes are brief responses to the stated prompts.
 
 Write a measurement and motion equation with units. Plan a raw RF versus tracker comparison using the same trace. Describe what happens when RF falls silent or the robot stops. Include exact evidence locations and test conditions. Use the [full analysis template](../../04_Research_Analysis/Paper_Analysis_Template.md) for more detail.
 
 ## Progress checklist
 
+- [ ] Complete the three brief foundational notes.
 - [ ] Finish the three shared analyses and compare the experiments.
 - [ ] Finish the four specialist analyses and work one equation or algorithm example.
 - [ ] Review evidence with a teammate and save your contribution in [Shared Findings](../Shared_Findings.md).

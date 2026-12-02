@@ -4,7 +4,17 @@
 
 The [research inventory](Research_Inventory.csv) is the machine-readable source catalog. Individual records describe the evidence and reading scope. Dates, hardware, and metrics should be cited from the paper and experimental condition identified in the record.
 
+## Level 1 — Foundational Research
+
+| ID and guide | Required reading focus | Original repository file |
+|---|---|---|
+| [P01](../01_Learning_and_Fundamentals/Foundational_Reading.md#p01) | Indoor robot positioning, measurement geometry, and motion fusion | [Publisher PDF](Introduction_Evidence/01_Research_Papers/P01_Huang_2023.pdf) |
+| [P02](../01_Learning_and_Fundamentals/Foundational_Reading.md#p02) | Measurement and radio trade-offs and fixed-receiver architectures | [Accepted manuscript](Introduction_Evidence/01_Research_Papers/P02_Zafari_2019.pdf) |
+| [P09](../01_Learning_and_Fundamentals/Foundational_Reading.md#p09) | Metrics, changing conditions, and mitigation ideas | [Publisher PDF](Introduction_Evidence/01_Research_Papers/P09_Deshmukh_2025.pdf) |
+
 ## Required papers
+
+Level 2 contains the 15 approved experimental publications in Groups 0–3.
 
 | ID | Paper record | Source | PDF |
 |---|---|---|---|
@@ -25,6 +35,8 @@ The [research inventory](Research_Inventory.csv) is the machine-readable source 
 | E4 | [UTIL: An ultra-wideband time-difference-of-arrival indoor localization dataset](../02_Research_Papers/Group_3_Experiments_and_Evaluation.md#e4) | [DOI](https://doi.org/10.1177/02783649241230640) | [Repository copy](../02_Research_Papers/PDFs/E4_Zhao_2024.pdf) · [Full text](https://www.dynsyslab.org/wp-content/papercite-data/pdf/zhao-ijrr24.pdf#page=1) |
 
 ## Supporting material
+
+Level 3 contains optional resources organized by engineering question and group.
 
 - [Supporting research and educational resources](Supporting_Research.md)
 - [Practical implementations and datasets](../03_Existing_Systems_and_Projects/Practical_Resources.md)

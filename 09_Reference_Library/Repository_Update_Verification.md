@@ -2,7 +2,15 @@
 
 [Research index](Research_Index.md) · [Core inventory](Research_Inventory.csv) · [PDF provenance](../02_Research_Papers/PDFs/README.md)
 
+## Reading levels update
+
+- The [Level 1 guide](../01_Learning_and_Fundamentals/Foundational_Reading.md) assigns selected portions of the three original repository PDFs. Section, figure, equation, and table locators were checked against those files. P01 covers geometry and fusion, P02 covers radio and architecture choices, and P09 covers benchmarks and changing conditions. P02 page numbers follow the accepted manuscript.
+- The [member workspaces](../08_Team_Workspace/README.md) each link to all three Level 1 excerpts and the seven existing Level 2 papers. Nine notes and all 21 experimental analyses are pending. The four experimental guides, all paper PDFs, and the historical research and academic files are unchanged. Updated relative links and heading targets were checked.
+- The [weekly plan](../08_Team_Workspace/Reading_Plan.md#time-budget) estimates 10½–14½ hours per person, with a second-week option for unfinished analyses and synthesis. The estimate assumes targeted reading and a first analysis. Lab setup and optional resource reading are outside that estimate. The [Level 3 guide](Supporting_Research.md) explains when and why to use each supporting item.
+
 ## Numbered layout verification
+
+The notes in this section describe the previous layout update.
 
 - All 15 approved papers retain their DOI and identifiers, including the P06, P07 and P10 aliases. Eleven have an unchanged repository PDF. C2, R1, R3 and E2 use external full text. The TyrLoc PDF was confirmed through the indexed copy. A direct automated request did not resolve.
 - The [introduction evidence package](Introduction_Evidence/README.md) contains 32 unchanged historical files. The 77 local Word link targets resolve within it. All 19 inventory PDF checksums match.

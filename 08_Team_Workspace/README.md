@@ -8,6 +8,6 @@
 | [Member 2](Member_2/README.md) | Group 2 — Localization and Tracking |
 | [Member 3](Member_3/README.md) | Group 3 — Experiments and Evaluation |
 
-Each member page links the three shared papers, four specialized papers, weekly checkpoints, and seven analysis files. Open an analysis and use GitHub’s edit button or edit the same file in your local clone. Save it in your own member folder so teammates can review your reasoning and sources.
+Each member page links ten publications, weekly checkpoints, a short notes file for three shared foundational readings, and seven analysis files for the three shared and four specialized experiments. Open an analysis and use GitHub’s edit button or edit the same file in your local clone. Save it in your own member folder so teammates can review your reasoning and sources.
 
-**Output** — Save your seven analyses in your member folder. Record comparisons, system sketches, and meeting decisions in [Shared Findings](Shared_Findings.md). Review the [end-of-phase deliverables](../00_Start_Here/README.md#end-of-phase-deliverables) together before drafting the model.
+**Output** — Save your three brief notes and seven detailed analyses in your member folder. Record comparisons, system sketches, and meeting decisions in [Shared Findings](Shared_Findings.md). Review the [end-of-phase deliverables](../00_Start_Here/README.md#end-of-phase-deliverables) together before drafting the model.
