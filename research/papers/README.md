@@ -1,0 +1,24 @@
+# Paper PDF provenance and access
+
+[Research index](../../Research_Index.md) · [Complete inventory](../../Research_Inventory.csv)
+
+These unmodified files are source publications. The English research records and technical notes elsewhere in the repository are project analyses. Follow the license and attribution terms for each paper. The repository is publicly accessible and the UTIL copy is included for noncommercial academic research.
+
+| ID | Title and authors | Repository PDF | Source and rights | Pages |
+|---|---|---|---|---|
+| C1 | *GROF: Indoor Localization Using a Multiple-Bandwidth General Regression Neural Network and Outlier Filter* — Zhang Chen; Jinlong Wang (2018) | [Original](C1_Chen_Wang_2018.pdf) | [Publisher record](https://doi.org/10.3390/s18113723) · [Downloaded version](https://mdpi-res.com/d_attachment/sensors/sensors-18-03723/article_deploy/sensors-18-03723.pdf) · CC BY 4.0 | 27 |
+| R2 | *A Wi-Fi-Based Wireless Indoor Position Sensing System with Multipath Interference Mitigation* — Tuo Xie; Hanjun Jiang; Xijin Zhao; Chun Zhang (2019) | [Original](R2_Xie_2019.pdf) | [Publisher record](https://doi.org/10.3390/s19183983) · [Downloaded version](https://mdpi-res.com/d_attachment/sensors/sensors-19-03983/article_deploy/sensors-19-03983.pdf) · CC BY 4.0 | 19 |
+| R4 | *Indoor Positioning of Low-Cost Narrowband IoT Nodes: Evaluation of a TDoA Approach in a Retail Environment* — Daniel Neunteufel; Stefan Grebien; Holger Arthaber (2022) | [Original](R4_Neunteufel_2022.pdf) | [Publisher record](https://doi.org/10.3390/s22072663) · [Downloaded version](https://mdpi-res.com/d_attachment/sensors/sensors-22-02663/article_deploy/sensors-22-02663.pdf) · CC BY 4.0 | 24 |
+| T1 | *Tracking Mobile Robot in Indoor Wireless Sensor Networks* — Liping Zhang; Cheng-Chew Lim; Yiping Chen; Hamid Reza Karimi (2014) | [Original](T1_Zhang_2014.pdf) | [Publisher record](https://doi.org/10.1155/2014/837050) · [Downloaded version](https://pdfs.semanticscholar.org/e3a2/dcaf9c476ecca70e760eca726bdfe21c61a4.pdf#page=1) · Creative Commons Attribution license stated in the version of record | 9 |
+| T2 | *Self-Adaptive Filtering Approach for Improved Indoor Localization of a Mobile Node with Zigbee-Based RSSI and Odometry* — Anbalagan Loganathan; Nur Syazreen Ahmad; Patrick Goh (2019) | [Original](T2_Loganathan_2019.pdf) | [Publisher record](https://doi.org/10.3390/s19214748) · [Downloaded version](https://mdpi-res.com/d_attachment/sensors/sensors-19-04748/article_deploy/sensors-19-04748.pdf) · CC BY 4.0 | 25 |
+| T4 | *Robot Localisation Using UHF-RFID Tags: A Kalman Smoother Approach* — Farhad Shamsfakhr; Andrea Motroni; Luigi Palopoli; Alice Buffi; Paolo Nepa; Daniele Fontanelli (2021) | [Original](T4_Shamsfakhr_2021.pdf) | [Publisher record](https://doi.org/10.3390/s21030717) · [Downloaded version](https://mdpi-res.com/d_attachment/sensors/sensors-21-00717/article_deploy/sensors-21-00717.pdf) · CC BY 4.0 | 19 |
+| E1 | *Bluetooth RSSI-Based Lightweight Indoor Robot Localization for Edge Devices in Obstructed Environments* — Kisu Ok; Geunyoung Heo; Sunghoon Bae; Cheonghwa Lee; Sung-Hoon Ahn (2025) | [Original](E1_Ok_2025.pdf) | [Publisher record](https://doi.org/10.1109/ACCESS.2025.3632470) · [Downloaded version](https://kumoh.scholarworks.kr/api/assets/23ce29d0-315d-43d6-a46e-4a2944bed905/download#page=1) · CC BY 4.0, stated on the IEEE version of record | 11 |
+| E4 | *UTIL: An ultra-wideband time-difference-of-arrival indoor localization dataset* — Wenda Zhao; Abhishek Goudar; Xinyuan Qiao; Angela P. Schoellig (2024) | [Original](E4_Zhao_2024.pdf) | [Publisher record](https://doi.org/10.1177/02783649241230640) · [Downloaded version](https://www.dynsyslab.org/wp-content/papercite-data/pdf/zhao-ijrr24.pdf#page=1) · CC BY-NC 4.0 per SAGE; unmodified version of record for noncommercial academic use | 14 |
+
+The inventory records SHA-256 checksums. The MDPI copies and E1 retain CC BY 4.0 notices. T1 retains the Creative Commons Attribution notice printed on the Hindawi version. E4 uses the author-hosted copy of the version of record; [SAGE specifies CC BY-NC 4.0](https://journals.sagepub.com/doi/full/10.1177/02783649241230640). For commercial reuse of E4, follow the publisher's terms.
+
+## Existing and externally linked sources
+
+- C3, T3 and E3 use the existing [P06, P07 and P10 originals](../../Research_Index.md#historic-identifiers-used-by-core-papers). Their historic copies and highlights retain their original paths.
+- C2, R1, R3 and E2 have verified external full-text routes. The repository links to those sources as an access route; permission to redistribute the specific available files in this public repository was not established. See their core records for the official DOI and supported author copies.
+- Authorized access to a paper does not transfer rights to source data, code, reprints or third-party material. Check separate terms when republishing any linked resource.
